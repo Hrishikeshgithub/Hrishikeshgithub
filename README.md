@@ -5,14 +5,14 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=RAG+Systems+%26+LLM+Applications;Published+AI+Researcher+(6+Papers);MLOps+%7C+FastAPI+%7C+LangChain;Building+AI+that+Ships+to+Production)](https://git.io/typing-svg)
 
 <p>
-  <a href="https://www.linkedin.com/in/hrishikesh-shiralaskar"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/hrishikesh-shiralaskar/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:hrishikeshshiralaskar@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/VJ-Shukla"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white"/></a>
+  <a href="https://github.com/Hrishikeshgithub"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://hrishikeshshiralaskar.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
+  <a href="https://scholar.google.com/citations?user=1maP_kYAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white"/></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=VJ-Shukla&color=58a6ff&style=flat-square&label=Profile+Views" />
+<img src="https://komarev.com/ghpvc/?username=Hrishikeshgithub&color=58a6ff&style=flat-square&label=Profile+Views" />
 
 </div>
 
@@ -35,10 +35,10 @@ class HrishikeshShiralaskar:
         return "Seeking a 6-month internship in Industrial AI, Automation & Data Engineering"
 
     def fun_fact(self):
-        return "I was President of Student Council overseeing 18+ clubs & 200 members 🎓"
+        return "President of Student Council — overseeing 18+ clubs & 200 members 🎓"
 ```
 
-> 🔬 Third-year CSE undergrad with hands-on experience in **LLM applications, RAG systems, and Python-based AI development**. Built production-grade AI tools using **LangChain, FAISS, FastAPI, and Gemini**. Published researcher with **6 conference papers** in AI, ML, and healthcare systems (IEEE & international venues).
+> 🔬 Third-year CSE undergrad with hands-on experience in **LLM applications, RAG systems, and Python-based AI development**. Built production-grade AI tools using **LangChain, FAISS, FastAPI, and Gemini**. Published researcher with **6 conference papers** in AI, ML, and healthcare systems at IEEE & international venues.
 
 ---
 
@@ -49,8 +49,8 @@ class HrishikeshShiralaskar:
 <td width="50%" valign="top">
 
 ### 🤖 AARVIK — RAG-Based Industrial PDF Q&A
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/VJ-Shukla)
-[![IEEE](https://img.shields.io/badge/IEEE-Published-00629B?style=flat-square&logo=ieee)](https://github.com/VJ-Shukla)
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Hrishikeshgithub/AARVIK-s-Repo)
+[![IEEE](https://img.shields.io/badge/IEEE-Published-00629B?style=flat-square&logo=ieee)](https://ieeexplore.ieee.org/abstract/document/11412871)
 
 **Tech:** `FastAPI` `Streamlit` `LangChain` `FAISS` `Gemini 1.5 Flash` `MongoDB` `HuggingFace`
 
@@ -58,13 +58,13 @@ class HrishikeshShiralaskar:
 - HuggingFace sentence embeddings + FAISS vector search for semantic querying
 - LangChain + Gemini 1.5 Flash pipeline; MongoDB Atlas for scalable storage
 - Real-time Q&A over multi-hundred-page PDFs
-- 📄 **Published:** ICMCSI 2026, IEEE
+- 📄 **Published:** [ICMCSI 2026, IEEE](https://ieeexplore.ieee.org/abstract/document/11412871)
 
 </td>
 <td width="50%" valign="top">
 
-### 🤖 Hierarchical Hybrid Control for Microrobot Navigation
-[![GitLab](https://img.shields.io/badge/GitLab-Repo-FC6D26?style=flat-square&logo=gitlab)](https://github.com/VJ-Shukla)
+### 🦠 Hierarchical Hybrid Control for Microrobot Navigation
+[![GitLab](https://img.shields.io/badge/GitLab-Repo-FC6D26?style=flat-square&logo=gitlab)](https://gitlab.com/git2355612/microrobot-rl)
 
 **Tech:** `Python` `JAX` `DreamerV3` `MPC` `A* Search`
 
@@ -79,26 +79,26 @@ class HrishikeshShiralaskar:
 <td width="50%" valign="top">
 
 ### 🚦 Real-Time Traffic Detection with YOLOv8
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Post-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/hrishikesh-shiralaskar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Post-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/posts/hrishikesh-shiralaskar_ai-machinelearning-computervision-activity-7307156116814082048-WPLv?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEDBtEQBwrHLnkJfQBbblR6fRwyBj_-7tE4)
 
 **Tech:** `YOLOv8` `OpenCV` `PyTorch` `Python`
 
 - Real-time vehicle detection & counting with Smart Traffic Management
-- Dynamically adjusts signal wait times based on live congestion
+- Dynamically adjusts signal wait times based on live congestion levels
 - Detects cars, trucks, buses & motorbikes with optimized inference pipeline
 
 </td>
 <td width="50%" valign="top">
 
 ### 🎵 Emotion-Based Music Recommendation System
-[![IEEE](https://img.shields.io/badge/IEEE-Published-00629B?style=flat-square&logo=ieee)](https://github.com/VJ-Shukla)
+[![IEEE](https://img.shields.io/badge/IEEE-Published-00629B?style=flat-square&logo=ieee)](https://ieeexplore.ieee.org/abstract/document/10968205)
 
 **Tech:** `Deep Learning` `Streamlit` `Python` `ML`
 
 - Real-time AI system classifying user emotions via deep learning
 - Maps emotions to personalized playlists using a custom-trained ML model
 - Streamlit-based web interface with user authentication
-- 📄 **Published:** ICMLAS 2025, IEEE
+- 📄 **Published:** [ICMLAS 2025, IEEE](https://ieeexplore.ieee.org/abstract/document/10968205)
 
 </td>
 </tr>
@@ -108,13 +108,16 @@ class HrishikeshShiralaskar:
 
 ## 📚 Publications
 
-| # | Title | Venue | Year |
-|---|-------|-------|------|
-| 1 | **AARVIK:** A Web-Based PDF Q&A System Using Vector Embeddings and LLMs | ICMCSI – IEEE | 2026 |
-| 2 | Beyond Playlists: AI-Driven Emotion-Based Music Recommendation Systems | ICMLAS – IEEE | 2025 |
-| 3 | The State of the Art in Conversational Document Analysis: A Review of RAG-Based Architectures | DMIHER Int'l Conference on AI in Healthcare | 2025 |
+> 🔗 View all 6 papers on [**Google Scholar**](https://scholar.google.com/citations?hl=en&view_op=list_works&gmla=AF9nlQuvVvhZ0srJU8_4IJk0qVmf128gCPSl9bKTCnJC1fFKrLcu5OnBl5LYqxXGQagxv6EXppiGJr1ZdzL58zpAz3pt&user=1maP_kYAAAAJ)
 
-📖 [View all 6 papers on Google Scholar →](#)
+| # | Title | Venue | Year | Link |
+|---|-------|-------|------|------|
+| 1 | **AARVIK: A Web-Based PDF Q&A System Using Vector Embeddings and LLMs** — H. Shiralaskar, C. Puri, S. Dhande, K. Wanjari, T. Gawande, H. Chamatkar | ICMCSI – IEEE | 2026 | [📄 IEEE](https://ieeexplore.ieee.org/abstract/document/11412871) |
+| 2 | **Beyond Playlists: AI-Driven Emotion-Based Music Recommendation Systems** — H. Shiralaskar, S. Mendhe | ICMLAS – IEEE | 2025 | [📄 IEEE](https://ieeexplore.ieee.org/abstract/document/10968205) |
+| 3 | **The State of the Art in Conversational Document Analysis: A Review of RAG-Based Architectures** — H. Shiralaskar, S. Dagadkar, K. Wanjari, S.S. Chavhan, T. Gawande et al. | 3rd DMIHER Int'l Conference on AI in Healthcare | 2025 | — |
+| 4 | **3D Volume Reconstruction of the Knee from 2D CT Slices for Medical Visualization** — H. Chamatkar, T.A. Gawande, S. Bansod, R.P. Nandanwar, P. Ghulaxe et al. | 3rd DMIHER Int'l Conference on AI in Healthcare | 2025 | — |
+| 5 | **AI-Based Sentiment and Emotion Analysis of Health Tweets: A Review** — K. Wanjari, T. Gawande, H. Chamatkar, H. Shiralaskar, U. Gawande et al. | 3rd DMIHER Int'l Conference on AI in Healthcare | 2025 | — |
+| 6 | **Blockchain Innovation for Healthcare Data Security** — R. Rudrakar, C. Puri, A. Lichade, H. Shiralaskar | 2nd Int'l Conference on Electronic Circuits and Signaling | 2025 | — |
 
 ---
 
@@ -161,27 +164,27 @@ class HrishikeshShiralaskar:
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=VJ-Shukla&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VJ-Shukla&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Hrishikeshgithub&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hrishikeshgithub&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff"/>
 
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VJ-Shukla&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=ff6e6e&currStreakLabel=58a6ff" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hrishikeshgithub&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=ff6e6e&currStreakLabel=58a6ff" />
 </div>
 
 ---
 
 ## 🏆 Experience & Leadership
 
-**💼 AI Content Curator & Technology Intern** — *Next Leap Analytics Pvt. Ltd.* `May 2025 – July 2025`
+**💼 AI Content Curator & Technology Intern** — [*Next Leap Analytics Pvt. Ltd.*](https://www.linkedin.com/company/nextleap-ai/) `May 2025 – July 2025`
 - Contributed to Generative-AI-based content creation, video scripting, and data management pipelines
 - Curated and tagged **4,500+ academic questions** and **9,000+ screenshots** across CBSE, ICSE, and ISC boards
-- Proposed an AI-powered tool to automate screenshot naming, improving team workflow efficiency
+- Proposed an AI-powered automation tool for screenshot naming, improving team workflow efficiency
 
 **👑 President, Student Council** — *Faculty of Engineering & Technology, DMIHER* `June 2024 – June 2025`
 - Led and oversaw **18+ student clubs** including GDG, IEEE, CSI, IETE, ISTE, C4GT, and Geeks for Geeks
-- Managed **100–200 active student members**, fostering collaboration across technical and extracurricular initiatives
+- Managed **100–200 active student members** across technical and extracurricular initiatives
 
 **🎯 General Secretary, Core Committee** — *IGNITRA 3.0* `Dec 2024 – Feb 2025`
 - Received **Certificate of Appreciation** for IGNITRA 3.0 — annual fest uniting six colleges
@@ -208,8 +211,10 @@ I'm actively looking for a **6-month internship** in:
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hrishikesh-shiralaskar)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hrishikesh-shiralaskar/)
+[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hrishikeshshiralaskar.vercel.app/)
 [![Email](https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hrishikeshshiralaskar@gmail.com)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?hl=en&view_op=list_works&gmla=AF9nlQuvVvhZ0srJU8_4IJk0qVmf128gCPSl9bKTCnJC1fFKrLcu5OnBl5LYqxXGQagxv6EXppiGJr1ZdzL58zpAz3pt&user=1maP_kYAAAAJ)
 
 </div>
 
